@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240" width="320" height="240">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f8fafc" />
+      <stop offset="100%" stop-color="#edf2f7" />
+    </linearGradient>
+    <linearGradient id="tubeGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#e2e8f0" />
+      <stop offset="35%" stop-color="#ffffff" />
+      <stop offset="100%" stop-color="#cbd5e1" />
+    </linearGradient>
+    <linearGradient id="tealBand" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0d9488" />
+      <stop offset="50%" stop-color="#14b8a6" />
+      <stop offset="100%" stop-color="#0f766e" />
+    </linearGradient>
+    <radialGradient id="shadowGrad" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#0f172a" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect width="320" height="240" fill="url(#bgGrad)" />
+  <ellipse cx="160" cy="204" rx="68" ry="14" fill="url(#shadowGrad)" />
+  <g transform="rotate(-14 160 120)">
+    <!-- Crimped top -->
+    <rect x="122" y="34" width="76" height="14" rx="3" fill="#cbd5e1" />
+    <line x1="126" y1="39" x2="194" y2="39" stroke="#94a3b8" stroke-width="1.5" />
+    <line x1="126" y1="43" x2="194" y2="43" stroke="#94a3b8" stroke-width="1.5" />
+    <!-- Tube body -->
+    <path d="M122 48 L198 48 L186 168 L134 168 Z" fill="url(#tubeGrad)" />
+    <!-- Teal label band -->
+    <path d="M126 76 L194 76 L190 128 L130 128 Z" fill="url(#tealBand)" />
+    <!-- Plus symbol -->
+    <rect x="156" y="88" width="8" height="26" rx="2" fill="#ffffff" />
+    <rect x="147" y="97" width="26" height="8" rx="2" fill="#ffffff" />
+    <!-- Cap -->
+    <rect x="141" y="168" width="38" height="24" rx="4" fill="#0f766e" />
+    <line x1="149" y1="168" x2="149" y2="192" stroke="#14b8a6" stroke-width="1.5" />
+    <line x1="160" y1="168" x2="160" y2="192" stroke="#14b8a6" stroke-width="1.5" />
+    <line x1="171" y1="168" x2="171" y2="192" stroke="#14b8a6" stroke-width="1.5" />
+  </g>
+</svg>
